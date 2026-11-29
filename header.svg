@@ -140,7 +140,7 @@
 
     <!-- #region description  (EDITE A DESCRIÇÃO AQUI) -->
     <g class="animate-fade-in-bottom description">
-      <text x="448" y="188" text-anchor="middle" class="t-desc" fill="#475569">Information Systems Student · IFMG</text>
+      <text x="448" y="188" text-anchor="middle" class="t-desc" fill="#475569">Estudante de Sistemas de Informação · IFMG</text>
     </g>
     <!-- #endregion -->
 
