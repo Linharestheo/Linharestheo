@@ -6,16 +6,16 @@
   </picture>
 </a>
 
-### About me
+### `<about />`
 
-### Skills and Tools
+### `<skills />`
 
 
 <p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,vscode,figma" />
 </p>
 
-### Statistics on GitHub
+### `<stats />`
 
 <div align="center">
   <img 
