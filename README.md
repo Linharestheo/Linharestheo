@@ -68,7 +68,7 @@ const theo = {
     <img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" />
   </a>
   &nbsp;
-  <a href="https://discord.com/users/SEU-ID-NUMERICO" target="_blank">
+  <a href="https://discord.com/users/412628426848206850" target="_blank">
     <img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord" />
   </a>
 </p>
