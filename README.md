@@ -9,6 +9,6 @@
 ### Skills and Tools
 
 
-<p align="left">
+<p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github" />
 </p>
