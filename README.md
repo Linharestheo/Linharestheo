@@ -60,13 +60,15 @@ const theo = {
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
   </a>
-  <a href="mailto:seu-email@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/SEU-USUARIO">
+  &nbsp;
+  <a href="https://www.instagram.com/SEU-USUARIO" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" />
+  </a>
+  &nbsp;
+  <a href="https://discord.com/users/SEU-ID-NUMERICO" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord" />
   </a>
 </p>
