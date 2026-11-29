@@ -17,7 +17,7 @@ const theo = {
   name: "Theo Linhares",
   course: "Sistemas de Informação",
   institution: "IFMG",
-  focus: ["automação", "agentes-de-ia", "n8n", "workflows"],
+  focus: ["automação", "agentes-de-ia", "n8n workflows"],
 };
 ```
 
