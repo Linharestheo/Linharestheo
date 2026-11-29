@@ -10,10 +10,10 @@
 
 ```js
 const theo = {
-  nome: "Theo Linhares",
-  curso: "Sistemas de Informação",
-  instituicao: "IFMG",
-  foco: ["automação", "web", "banco de dados"],
+  name: "Theo Linhares",
+  course: "Sistemas de Informação",
+  institution: "IFMG",
+  focus: ["automação", "web", "banco de dados"],
 };
 ```
 
