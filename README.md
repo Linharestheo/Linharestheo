@@ -10,5 +10,5 @@
 
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,n8n" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github" />
 </p>
