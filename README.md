@@ -6,6 +6,8 @@
   </picture>
 </a>
 
+### Skills and Tools
+
 <p align="left">
     <img src="https://skillicons.dev/icons?i=java,php,html,css,javascript,git,github,mysql,c" />
 </p>
