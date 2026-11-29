@@ -23,7 +23,6 @@ const theo = {
 };
 ```
 
-<br>
 
 ### `<skills and tools />`
 
