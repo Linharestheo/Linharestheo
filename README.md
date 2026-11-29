@@ -61,18 +61,12 @@ const theo = {
 
 <p align="center">
   <a href="https://www.linkedin.com/in/SEU-USUARIO">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="32" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="mailto:seu-email@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="32" alt="Gmail" />
+    <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" />
   </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/SEU-USUARIO">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" height="32" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/55DDDNUMERO">
-    <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="32" alt="WhatsApp" />
+    <img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" />
   </a>
 </p>
