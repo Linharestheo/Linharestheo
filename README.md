@@ -39,6 +39,12 @@ const theo = {
 
 <p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,vscode,figma" />
+    <br><br>
+    <img src="https://cdn.simpleicons.org/claude" height="40" />
+    &nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/googlegemini" height="40" />
+    &nbsp;&nbsp;
+    <img src="https://cdn.simpleicons.org/openai/white" height="40" />
 </p>
 
 <br>
