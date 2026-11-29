@@ -55,4 +55,4 @@ const theo = {
 
 <br>
  
-### `Contact`
+### `<Contact />`
