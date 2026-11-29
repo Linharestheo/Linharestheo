@@ -18,7 +18,7 @@ Sou estudante de Sistemas de Informação no IFMG, interessado em tecnologia, de
 const theo = {
   name: "Theo Linhares",
   course: "Sistemas de Informação",
-  institution: "IFMG",
+  institution: "IFMG - Campus São João Evangelista",
   focus: ["automação", "agentes-de-ia", "n8n workflows"],
 };
 ```
