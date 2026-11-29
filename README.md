@@ -60,16 +60,19 @@ const theo = {
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/SEU-USUARIO">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="32" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:seu-email@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="32" alt="Gmail" />
   </a>
-  <a href="https://www.instagram.com/SEU-USUARIO" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/SEU-USUARIO">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" height="32" alt="Instagram" />
   </a>
-  <a href="https://wa.me/55DDDNUMERO" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/55DDDNUMERO">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" height="32" alt="WhatsApp" />
   </a>
 </p>
