@@ -60,8 +60,8 @@ const theo = {
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/theo-linhares-b9906b302" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://www.instagram.com/SEU-USUARIO" target="_blank">
