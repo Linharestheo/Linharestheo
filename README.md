@@ -27,7 +27,6 @@ const theo = {
 
 <br>
 
-
 <p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,vscode,figma" />
 </p>
@@ -35,6 +34,8 @@ const theo = {
 <br>
 
 ### `<Statistics on GitHub />`
+
+<br>
 
 <div align="center">
   <img 
