@@ -52,3 +52,7 @@ const theo = {
     src="https://github-readme-stats-blush-delta-26.vercel.app/api/top-langs?username=Linharestheo&locale=pt-br&hide_title=true&layout=compact&card_width=320&langs_count=8&theme=tokyonight&hide_border=false&order=2"
   />
 </div>
+
+<br>
+ 
+### `Contact`
