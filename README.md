@@ -10,6 +10,8 @@
 
 ### `<about me />`
 
+Sou estudante de Sistemas de Informação no IFMG, interessado em tecnologia, desenvolvimento de software e inteligência artificial. Atualmente, foco meus estudos em automação de processos, criação de agentes de IA e workflows com n8n, sempre buscando aprender e desenvolver novas soluções.
+
 <br>
 
 ```js
