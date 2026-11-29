@@ -1,10 +1,58 @@
-<!-- Tema dark · fundo #0d1117 · destaque #6390DC -->
+<!-- Estrutura inspirada em enjidev/enjidev · cabeçalho troca sozinho entre tema escuro e claro -->
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="header.svg" />
+    <img src="header.svg" alt="Theo Linhares | Estudante de Sistemas de Informação · IFMG" width="100%" />
+  </picture>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6390DC&height=220&section=header&text=Theo%20Linhares&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Sistemas%20de%20Informa%C3%A7%C3%A3o%20%C2%B7%20IFMG&descSize=18&descAlignY=60" alt="Theo Linhares" />
+<p align="center">
+  <a href="https://github.com/Linharestheo"><img alt="GitHub" src="https://img.shields.io/static/v1?color=%236390DC&label=GitHub&message=Linharestheo&style=flat&logo=github&logoColor=ffffff&labelColor=334155" /></a>
+  <img alt="IFMG" src="https://img.shields.io/static/v1?color=%236390DC&label=IFMG&message=S%C3%A3o+Jo%C3%A3o+Evangelista&style=flat&labelColor=334155" />
+  <!--
+  Para ativar mais badges, troque SEU-LINK e SEU-EMAIL e remova as marcas de comentário:
+  <a href="SEU-LINK-DO-LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/static/v1?color=%236390DC&label=LinkedIn&message=SEU-NOME&style=flat&logo=linkedin&logoColor=ffffff&labelColor=334155" /></a>
+  <a href="mailto:SEU-EMAIL"><img alt="E-mail" src="https://img.shields.io/static/v1?color=%236390DC&label=E-mail&message=contato&style=flat&logo=gmail&logoColor=ffffff&labelColor=334155" /></a>
+  -->
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=6390DC&background=00000000&center=true&vCenter=true&width=520&height=30&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o;IFMG+%C2%B7+Campus+S%C3%A3o+Jo%C3%A3o+Evangelista;Explorando+desenvolvimento+em+C%23" alt="Typing SVG" />
+<details open>
+<summary><h2>🛠️ Tecnologias</h2></summary>
+
+<p align="center">
+  <img alt="Tecnologias" src="https://skillicons.dev/icons?i=html,css,js,php,c,cpp,cs,mysql,postgres,git&theme=dark" />
+</p>
+
+</details>
+
+<details>
+<summary><h2>📊 Estatísticas</h2></summary>
+
+<p align="center">
+  <a href="https://github.com/Linharestheo">
+    <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=Linharestheo&style=flat&color=6390DC&label=Visitas+ao+perfil" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Linharestheo?tab=repositories&sort=stargazers">
+    <img alt="Linguagens mais usadas de Theo" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&username=Linharestheo&show_icons=true&title_color=b9ccf0&icon_color=475569&bg_color=90,0f172a,1e293b&text_color=cbd5e1&border_color=1e293b&text_bold=false&count_private=true" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Linharestheo?tab=repositories&sort=stargazers">
+    <img alt="Estatísticas do GitHub de Theo" src="https://github-readme-stats.vercel.app/api?username=Linharestheo&show_icons=true&title_color=b9ccf0&icon_color=475569&bg_color=90,0f172a,1e293b&text_color=cbd5e1&border_color=1e293b&text_bold=false&count_private=true&ring_color=6390DC" />
+  </a>
+</p>
+
+</details>
+
+<p align="center">
+  <sub>Layout inspirado em <a href="https://github.com/enjidev/enjidev">enjidev/enjidev</a></sub>
+</p>
 
 <br><br>
 
