@@ -14,3 +14,19 @@
 <p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,vscode,figma" />
 </p>
+
+### Statistics on GitHub
+
+<div align="center">
+  <img 
+    alt="GitHub Status" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats-blush-delta-26.vercel.app/api?username=Linharestheo&show_icons=true&theme=tokyonight&hide_border=false&locale=pt-br"
+  />
+  <img 
+    alt="GitHub Status" 
+    height="200" 
+    src="https://github-readme-stats-blush-delta-26.vercel.app/api/top-langs?username=Linharestheo&locale=pt-br&hide_title=true&layout=compact&card_width=320&langs_count=8&theme=tokyonight&hide_border=false&order=2"
+  />
+</div>
