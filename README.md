@@ -25,6 +25,8 @@ const theo = {
 
 ### `<skills and tools />`
 
+<br>
+
 
 <p align="center">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,php,javascript,html,css,mysql,postgres,git,github,vscode,figma" />
