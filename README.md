@@ -7,5 +7,5 @@
 </a>
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=java,php,python,html,css,javascript,typescript,react,angular,docker,postman,aws,vercel,postgresql,mongodb,git,github" />
+    <img src="https://skillicons.dev/icons?i=java,php,html,css,javascript,git,github,mysql,c++,c" />
 </p>
