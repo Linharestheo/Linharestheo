@@ -8,6 +8,15 @@
 
 ### `<about me />`
 
+```js
+const theo = {
+  nome: "Theo Linhares",
+  curso: "Sistemas de Informação",
+  instituicao: "IFMG",
+  foco: ["automação", "web", "banco de dados"],
+};
+```
+
 ### `<skills and tools />`
 
 
