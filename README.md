@@ -71,3 +71,13 @@ const theo = {
     <img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord" />
   </a>
 </p>
+
+<br>
+
+<a href="https://github.com/Linharestheo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./footer-light.svg">
+    <img alt="Want to build something together? Thanks for stopping by. Feel free to reach out." src="./footer-light.svg" width="100%" />
+  </picture>
+</a>
